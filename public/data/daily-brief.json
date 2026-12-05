@@ -1,91 +1,96 @@
 {
-  "generatedAt": "2026-12-04T19:15:07.384Z",
+  "generatedAt": "2026-12-05T01:54:49.188Z",
   "generatedBy": "gemini-cli",
   "model": "gemini-2.5-flash",
-  "narrative": "Recent technology headlines highlight intense regulatory scrutiny surrounding Nvidia leadership, accelerated adoption of post-quantum cryptography standards across major infrastructure providers, and rapid advancements in agentic AI and developer tooling.",
+  "narrative": "Recent technology headlines highlight intense regulatory and corporate governance scrutiny facing major semiconductor leadership, accelerated migration schedules for post-quantum cryptographic standards, and the broadening deployment of agentic AI across enterprise and public sectors. Major infrastructure expansions and new compliance requirements are reshaping both cloud development and customer service architectures.",
   "highlights": [
     {
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "whyItMatters": "Capitol Hill testimony regarding chip smuggling and regulatory compliance has intensified pressure on Nvidia leadership.",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "whyItMatters": "Nvidia's internal control disclosures and ongoing congressional scrutiny of leadership are heightening governance pressures across the tech sector.",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
       "category": "Technology",
-      "publishedAt": "2026-12-04T18:52:15.000Z"
+      "publishedAt": "2026-12-05T01:29:08.000Z"
+    },
+    {
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "whyItMatters": "Massive multi-billion-dollar investments in domestic fabrication facilities underscore the industry's aggressive push to expand advanced chip capacity.",
+      "sourceName": "The Verge",
+      "sourceUrl": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "category": "Technology",
+      "publishedAt": "2026-12-04T22:57:28.000Z"
+    },
+    {
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "whyItMatters": "New regulatory mandates requiring human customer service agents within 15 minutes signal a growing legislative pushback against automated customer support.",
+      "sourceName": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent",
+      "category": "Technology",
+      "publishedAt": "2026-12-04T22:52:03.000Z"
     },
     {
       "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-      "whyItMatters": "Accelerated threat timelines have prompted major web infrastructure providers to fast-track their post-quantum migration deadlines.",
+      "whyItMatters": "Accelerated quantum computing timelines have prompted major web security providers to advance their post-quantum cryptography migration deadlines.",
       "sourceName": "Cloudflare Blog",
       "sourceUrl": "https://blog.cloudflare.com/project-quantum-leap",
       "category": "Infrastructure",
       "publishedAt": "2026-12-03T12:13:29.000Z"
     },
     {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "whyItMatters": "New API capabilities enable developers to update system instructions dynamically while preserving prompt caches.",
-      "sourceName": "Google AI",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "title": "Expanding AI access for California’s public servants",
+      "whyItMatters": "Public sector partnerships are broadening enterprise AI deployment across government agencies to streamline administrative and civic workflows.",
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
       "category": "AI",
-      "publishedAt": "2026-12-03T18:00:00.000Z"
+      "publishedAt": "2026-12-04T16:00:00.000Z"
     },
     {
       "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "whyItMatters": "A lightweight Rust-based drop-in replacement significantly accelerates document generation without heavy runtime dependencies.",
+      "whyItMatters": "High-performance Rust-based drop-in replacements are dramatically improving document conversion speeds while eliminating bulky runtime dependencies.",
       "sourceName": "Hacker News",
       "sourceUrl": "https://github.com/weavon/weavon",
       "category": "Developer",
       "publishedAt": "2026-12-04T16:03:19.000Z"
     },
     {
-      "title": "Artemis III Crew Inspects Orion",
-      "whyItMatters": "Astronauts continue critical preparation milestones and spacecraft testing ahead of upcoming lunar rendezvous missions.",
+      "title": "Sols 5091-5096: The Little Camera That Could",
+      "whyItMatters": "Continued robotic exploration milestones on Mars highlight the enduring reliability and scientific value of long-running planetary missions.",
       "sourceName": "NASA Breaking News",
-      "sourceUrl": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion",
+      "sourceUrl": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
       "category": "Science",
-      "publishedAt": "2026-12-04T17:19:39.000Z"
-    },
-    {
-      "title": "AWS builds for more ambitious agents",
-      "whyItMatters": "Cloud providers are expanding infrastructure capabilities to support more complex and scalable autonomous multi-agent workflows.",
-      "sourceName": "AWS News Blog",
-      "sourceUrl": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
-      "category": "Infrastructure",
-      "publishedAt": "2026-12-01T17:52:24.000Z"
-    },
-    {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "whyItMatters": "Compact physical AI models are bringing advanced reasoning and edge capabilities directly to robotic hardware.",
-      "sourceName": "Hugging Face Blog",
-      "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "category": "AI",
-      "publishedAt": "2026-12-04T15:30:06.000Z"
+      "publishedAt": "2026-12-05T00:20:06.000Z"
     }
   ],
   "topics": [
     {
       "name": "Artificial Intelligence & Agents",
-      "summary": "Rapid expansion of agentic workflows, API updates, and physical AI edge models across industry leaders.",
-      "itemCount": 42
+      "summary": "Rapid adoption of frontier models, agentic workflows, and public sector AI partnerships across the technology landscape.",
+      "itemCount": 43
     },
     {
       "name": "Infrastructure & Cloud",
-      "summary": "Scaling high-performance computing, cloud storage, and accelerated server deployment for modern workloads.",
-      "itemCount": 35
+      "summary": "Expanding data center capacity, high-performance server deployment, and cloud-native acceleration.",
+      "itemCount": 36
     },
     {
       "name": "Security & Cryptography",
-      "summary": "Accelerated post-quantum cryptography transitions and robust runtime protection against emerging vulnerabilities.",
-      "itemCount": 28
+      "summary": "Accelerating migration to post-quantum cryptography standards and reinforcing zero-trust defenses.",
+      "itemCount": 29
+    },
+    {
+      "name": "Semiconductors & Manufacturing",
+      "summary": "Domestic chip fabrication investments and regulatory scrutiny on semiconductor supply chains.",
+      "itemCount": 24
     },
     {
       "name": "Space & Science",
-      "summary": "Ongoing lunar exploration milestones, space agency programs, and advanced scientific research.",
-      "itemCount": 25
+      "summary": "Advanced planetary exploration, lunar base planning, and atmospheric satellite research.",
+      "itemCount": 26
     },
     {
       "name": "Developer Tools & Open Source",
-      "summary": "High-performance Rust utilities, open-source document tools, and developer productivity enhancements.",
-      "itemCount": 38
+      "summary": "High-performance Rust tooling, lightweight document generation, and developer productivity enhancements.",
+      "itemCount": 39
     }
   ],
   "notes": []

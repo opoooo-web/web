@@ -1,96 +1,99 @@
 {
-  "generatedAt": "2026-12-05T01:54:49.188Z",
+  "generatedAt": "2026-12-05T10:50:55.546Z",
   "generatedBy": "gemini-cli",
   "model": "gemini-2.5-flash",
-  "narrative": "Recent technology headlines highlight intense regulatory and corporate governance scrutiny facing major semiconductor leadership, accelerated migration schedules for post-quantum cryptographic standards, and the broadening deployment of agentic AI across enterprise and public sectors. Major infrastructure expansions and new compliance requirements are reshaping both cloud development and customer service architectures.",
+  "narrative": "Recent developments highlight a major industry push toward post-quantum cryptography standards and accelerated semiconductor manufacturing, alongside expanding enterprise AI capabilities and autonomous agent tools. Major legislative moves and cloud infrastructure upgrades continue to reshape enterprise compliance, developer workflows, and hardware scalability. Meanwhile, scientific and space exploration milestones showcase ongoing innovation in lunar infrastructure and advanced simulation.",
   "highlights": [
     {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "whyItMatters": "Nvidia's internal control disclosures and ongoing congressional scrutiny of leadership are heightening governance pressures across the tech sector.",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
-      "category": "Technology",
-      "publishedAt": "2026-12-05T01:29:08.000Z"
-    },
-    {
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "whyItMatters": "Massive multi-billion-dollar investments in domestic fabrication facilities underscore the industry's aggressive push to expand advanced chip capacity.",
-      "sourceName": "The Verge",
-      "sourceUrl": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "category": "Technology",
-      "publishedAt": "2026-12-04T22:57:28.000Z"
-    },
-    {
-      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-      "whyItMatters": "New regulatory mandates requiring human customer service agents within 15 minutes signal a growing legislative pushback against automated customer support.",
-      "sourceName": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent",
-      "category": "Technology",
-      "publishedAt": "2026-12-04T22:52:03.000Z"
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "whyItMatters": "Developers can now update system instructions and tools mid-conversation while preserving prompt cache efficiency.",
+      "sourceName": "Google AI",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "category": "AI",
+      "publishedAt": "2026-12-03T18:00:00.000Z"
     },
     {
       "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-      "whyItMatters": "Accelerated quantum computing timelines have prompted major web security providers to advance their post-quantum cryptography migration deadlines.",
       "sourceName": "Cloudflare Blog",
       "sourceUrl": "https://blog.cloudflare.com/project-quantum-leap",
+      "whyItMatters": "Accelerated AI research has prompted Cloudflare to advance its post-quantum cryptography adoption deadline to 2027.",
       "category": "Infrastructure",
       "publishedAt": "2026-12-03T12:13:29.000Z"
     },
     {
-      "title": "Expanding AI access for California’s public servants",
-      "whyItMatters": "Public sector partnerships are broadening enterprise AI deployment across government agencies to streamline administrative and civic workflows.",
-      "sourceName": "OpenAI News",
-      "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
-      "category": "AI",
-      "publishedAt": "2026-12-04T16:00:00.000Z"
-    },
-    {
-      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "whyItMatters": "High-performance Rust-based drop-in replacements are dramatically improving document conversion speeds while eliminating bulky runtime dependencies.",
+      "title": "California to require businesses to provide customers with human support",
       "sourceName": "Hacker News",
-      "sourceUrl": "https://github.com/weavon/weavon",
+      "sourceUrl": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "whyItMatters": "New regulatory frameworks mandate that large companies offer real human support options to chatbot-weary customers.",
       "category": "Developer",
-      "publishedAt": "2026-12-04T16:03:19.000Z"
+      "publishedAt": "2026-12-05T08:00:58.000Z"
     },
     {
-      "title": "Sols 5091-5096: The Little Camera That Could",
-      "whyItMatters": "Continued robotic exploration milestones on Mars highlight the enduring reliability and scientific value of long-running planetary missions.",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+      "whyItMatters": "Massive global demand for accelerated computing drives TSMC to expand its manufacturing footprint with a major capital injection in Arizona.",
+      "category": "Technology",
+      "publishedAt": "2026-12-04T22:07:35.000Z"
+    },
+    {
+      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
       "sourceName": "NASA Breaking News",
-      "sourceUrl": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
+      "sourceUrl": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2",
+      "whyItMatters": "Daily astronomical features continue to inspire space discovery and document historic planetary missions.",
       "category": "Science",
-      "publishedAt": "2026-12-05T00:20:06.000Z"
+      "publishedAt": "2026-12-05T05:05:00.000Z"
+    },
+    {
+      "title": "AWS helps agents do more with your data",
+      "sourceName": "AWS News Blog",
+      "sourceUrl": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data",
+      "whyItMatters": "New data integrations enable AI agents to explore enterprise business data economically and accurately at scale.",
+      "category": "Infrastructure",
+      "publishedAt": "2026-12-02T16:31:02.000Z"
+    },
+    {
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "sourceName": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
+      "whyItMatters": "Consumer platforms are establishing rigorous pre-approval and content filtering standards for AI-powered interactive products.",
+      "category": "Technology",
+      "publishedAt": "2026-12-03T21:38:30.000Z"
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "whyItMatters": "Breakthrough mathematical preprints explore advanced manifold structures using novel computational homology techniques.",
+      "category": "Developer",
+      "publishedAt": "2026-12-05T01:56:13.000Z"
     }
   ],
   "topics": [
     {
-      "name": "Artificial Intelligence & Agents",
-      "summary": "Rapid adoption of frontier models, agentic workflows, and public sector AI partnerships across the technology landscape.",
-      "itemCount": 43
+      "name": "AI & Machine Learning",
+      "summary": "Advancements in frontier AI models, developer APIs, and autonomous agent capabilities across major tech ecosystems.",
+      "itemCount": 65
     },
     {
-      "name": "Infrastructure & Cloud",
-      "summary": "Expanding data center capacity, high-performance server deployment, and cloud-native acceleration.",
-      "itemCount": 36
-    },
-    {
-      "name": "Security & Cryptography",
-      "summary": "Accelerating migration to post-quantum cryptography standards and reinforcing zero-trust defenses.",
-      "itemCount": 29
-    },
-    {
-      "name": "Semiconductors & Manufacturing",
-      "summary": "Domestic chip fabrication investments and regulatory scrutiny on semiconductor supply chains.",
-      "itemCount": 24
-    },
-    {
-      "name": "Space & Science",
-      "summary": "Advanced planetary exploration, lunar base planning, and atmospheric satellite research.",
-      "itemCount": 26
+      "name": "Infrastructure & Security",
+      "summary": "Accelerated chip manufacturing investments, post-quantum cryptography transitions, and robust cloud infrastructure updates.",
+      "itemCount": 42
     },
     {
       "name": "Developer Tools & Open Source",
-      "summary": "High-performance Rust tooling, lightweight document generation, and developer productivity enhancements.",
-      "itemCount": 39
+      "summary": "New simulation frameworks, circuit design tools, and security standards empowering developers and open-source collaboration.",
+      "itemCount": 50
+    },
+    {
+      "name": "Science & Space Exploration",
+      "summary": "New lunar base updates, orbital satellite propulsion technologies, and significant mathematical and astronomical discoveries.",
+      "itemCount": 38
+    },
+    {
+      "name": "Technology Policy & Industry",
+      "summary": "Regulatory shifts in customer support mandates, congressional AI hearings, and major corporate funding and market developments.",
+      "itemCount": 45
     }
   ],
   "notes": []

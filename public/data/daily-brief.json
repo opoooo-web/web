@@ -1,90 +1,98 @@
 {
-  "generatedAt": "2026-12-13T08:40:25.735Z",
+  "generatedAt": "2026-12-14T01:02:45.253Z",
   "generatedBy": "gemini-cli",
   "model": "gemini-2.5-flash",
-  "narrative": "Recent updates highlight critical advancements in artificial intelligence models, memory-safe systems engineering, and astronomical observations. Notable releases include new compilation-checked memory safety techniques for C and C++, advanced firmware analysis tools, and stunning astronomical imagery from NASA. These developments demonstrate a strong ongoing focus on system security, developer productivity, and frontier science.",
+  "narrative": "Recent updates highlight major advances in AI reasoning models, post-quantum infrastructure migration, and advanced developer tooling. Flagship releases from AI labs and open-source engines complement expanding international space cooperation and hardware developments. These signals underscore a rapid industry push toward robust multi-agent systems and quantum-safe cryptographic standards.",
   "highlights": [
     {
-      "title": "Memory safe C and C++, checked at compile time",
-      "whyItMatters": "This project introduces new approaches to enforce memory safety in systems languages at compile time.",
+      "title": "MIT CADR Lisp Machine Emulator in the Browser",
+      "whyItMatters": "This browser-based emulator lets developers explore historical Lisp machine architectures directly on modern web clients.",
       "sourceName": "Hacker News",
-      "sourceUrl": "https://safe-c-project.github.io",
+      "sourceUrl": "https://stass.github.io/webcadr",
       "category": "Developer",
-      "publishedAt": "2026-12-13T05:21:47.000Z"
+      "publishedAt": "2026-12-14T00:25:12.000Z"
     },
     {
-      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-      "whyItMatters": "NASA featured breathtaking imagery of Geminid meteors captured over the MAGIC telescopes.",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "whyItMatters": "Apple prepares to mark the 20-year anniversary of the iPhone with an extensive rollout of new hardware products.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+      "category": "Technology",
+      "publishedAt": "2026-12-13T21:51:05.000Z"
+    },
+    {
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "whyItMatters": "Gravity Linux brings native M4 Mac support and Vulkan 1.4 capabilities ahead of upcoming hardware launches.",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://gravitylinux.org/blog/m4-release",
+      "category": "Developer",
+      "publishedAt": "2026-12-13T19:39:58.000Z"
+    },
+    {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "whyItMatters": "Recent data highlights the staggering scale at which large language models are generating synthetic textual content.",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "category": "Developer",
+      "publishedAt": "2026-12-13T19:06:06.000Z"
+    },
+    {
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "whyItMatters": "Kazakhstan's accession expands the international Artemis coalition to a record number of signatories for the year.",
       "sourceName": "NASA Breaking News",
-      "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes",
+      "sourceUrl": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year",
       "category": "Science",
-      "publishedAt": "2026-12-13T05:05:00.000Z"
+      "publishedAt": "2026-12-13T16:59:26.000Z"
     },
     {
-      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "whyItMatters": "Researchers demonstrated hardware security auditing techniques using electromagnetic fault injection on smart home devices.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-      "category": "Developer",
-      "publishedAt": "2026-12-13T04:34:55.000Z"
+      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+      "whyItMatters": "Cloudflare details urgent post-quantum cryptographic upgrades in response to impending browser certificate deadline changes.",
+      "sourceName": "Cloudflare Blog",
+      "sourceUrl": "https://blog.cloudflare.com/pq-your-domain",
+      "category": "Infrastructure",
+      "publishedAt": "2026-12-11T15:59:41.000Z"
     },
     {
-      "title": "An Agreement with André, and What's Next",
-      "whyItMatters": "Ruby Central announced key governance and partnership agreements shaping the future of the Ruby ecosystem.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://rubycentral.org/news/an-agreement-and-whats-next",
-      "category": "Developer",
-      "publishedAt": "2026-12-13T04:10:39.000Z"
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "whyItMatters": "Cloudflare open-sources its Rust-based inference engine featuring disaggregated prefill over RDMA for high GPU efficiency.",
+      "sourceName": "Cloudflare Blog",
+      "sourceUrl": "https://blog.cloudflare.com/open-sourcing-infire",
+      "category": "Infrastructure",
+      "publishedAt": "2026-12-11T14:00:00.000Z"
     },
     {
-      "title": "SSH-only operating system for the Macintosh SE",
-      "whyItMatters": "A developer built a specialized terminal operating system for vintage Macintosh hardware without underlying classic OS dependencies.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766",
-      "category": "Developer",
-      "publishedAt": "2026-12-13T03:11:46.000Z"
-    },
-    {
-      "title": "Unblockable Communication with Gravity [pdf]",
-      "whyItMatters": "A new preprint paper explores theoretical communication protocols leveraging gravitational signals.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://arxiv.org/abs/2511.16710",
-      "category": "Developer",
-      "publishedAt": "2026-12-13T03:09:09.000Z"
-    },
-    {
-      "title": "Where does P-256 live in a passport?",
-      "whyItMatters": "An in-depth technical analysis investigates cryptographic curve placement within electronic passports.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport",
-      "category": "Developer",
-      "publishedAt": "2026-12-13T02:51:43.000Z"
+      "title": "Introducing GPT‑6.3 Astra",
+      "whyItMatters": "OpenAI introduces its new flagship reasoning model designed for complex developer and enterprise workloads.",
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "category": "AI",
+      "publishedAt": "2026-12-11T19:00:00.000Z"
     }
   ],
   "topics": [
     {
       "name": "AI",
-      "summary": "Frontier models and machine learning infrastructure updates from leading research labs.",
+      "summary": "Frontier models, agent architectures, and machine learning infrastructure updates from leading research labs.",
       "itemCount": 114
     },
     {
       "name": "Technology",
-      "summary": "Consumer and enterprise technology news covering software, hardware, and industry trends.",
+      "summary": "Consumer electronics, mobile hardware trends, entertainment, and digital lifestyle updates.",
       "itemCount": 50
     },
     {
       "name": "Developer",
-      "summary": "Tools, language standards, security audits, and systems engineering breakthroughs.",
+      "summary": "Developer tooling, language standards, operating systems, and systems engineering breakthroughs.",
       "itemCount": 30
     },
     {
       "name": "Infrastructure",
-      "summary": "Cloud networking, post-quantum cryptography, and resilient distributed systems.",
+      "summary": "Cloud networking, post-quantum cryptography, data center resilience, and security controls.",
       "itemCount": 26
     },
     {
       "name": "Science",
-      "summary": "Astronomical discoveries, physics research, and space exploration updates.",
+      "summary": "Space exploration, astronomical observations, and scientific research breakthroughs.",
       "itemCount": 20
     }
   ],

@@ -1,91 +1,99 @@
 {
-  "generatedAt": "2026-12-17T19:04:11.026Z",
+  "generatedAt": "2026-12-17T22:51:21.613Z",
   "generatedBy": "gemini-cli",
   "model": "gemini-2.5-flash",
-  "narrative": "Today's briefing captures significant developments across artificial intelligence, infrastructure resilience, and technology regulation, highlighted by Mistral's new open models, major EU antitrust and compliance fines, and breakthroughs in developer tooling and materials science. Frontier labs continue expanding reasoning and multimodal agent capabilities while facing new regulatory and security scrutiny. Meanwhile, network traffic trends and open-source infrastructure updates underscore a rapidly evolving digital landscape.",
+  "narrative": "Today's technology briefing highlights major model releases from Mistral and Hugging Face alongside critical regulatory actions in Europe and semiconductor supply chain investments. Infrastructure and developer ecosystems advance with post-quantum cryptography standards and new language releases like Go 1.28.",
   "highlights": [
     {
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "whyItMatters": "Provides guidance on fine-tuning NVIDIA Nemotron 3.5 to optimize agentic model handoffs.",
+      "sourceName": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "category": "AI",
+      "publishedAt": "2026-12-17T22:51:03.000Z"
+    },
+    {
       "title": "Mistral 5 Nano and Flash",
-      "whyItMatters": "Mistral's new open-weight models deliver high efficiency and performance to rival competitors at the AI frontier.",
+      "whyItMatters": "Mistral releases new open models aimed at matching efficiency and performance on the AI frontier.",
       "sourceName": "Hacker News",
       "sourceUrl": "https://mistral.ai/news/mistral-5",
       "category": "Developer",
       "publishedAt": "2026-12-17T18:33:57.000Z"
     },
     {
-      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-      "whyItMatters": "European regulators enforce strict Digital Services Act rules regarding addictive design and user safety.",
-      "sourceName": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T18:46:25.000Z"
-    },
-    {
-      "title": "Google Finance lands on iPhone with a dedicated iOS app",
-      "whyItMatters": "Users gain dedicated mobile access to portfolio tracking and instant financial insights on iOS.",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T19:01:29.000Z"
-    },
-    {
-      "title": "A newly discovered material superconducts at a record-breaking 0°C",
-      "whyItMatters": "Room-temperature superconductivity advancements promise transformative efficiency for power transmission and computing.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
-      "category": "Developer",
-      "publishedAt": "2026-12-17T17:45:38.000Z"
-    },
-    {
-      "title": "A year in milliseconds: 2026 Radar Year in Review",
-      "whyItMatters": "Cloudflare's annual review highlights automated bot traffic surpassing human requests across global web infrastructure.",
-      "sourceName": "Cloudflare Blog",
-      "sourceUrl": "https://blog.cloudflare.com/radar-2026-year-in-review",
-      "category": "Infrastructure",
-      "publishedAt": "2026-12-16T14:01:07.000Z"
-    },
-    {
       "title": "Go 1.28 Release Candidate is released",
-      "whyItMatters": "Go developers can now test new runtime improvements, tooling enhancements, and feature updates.",
+      "whyItMatters": "The Go programming language advances toward its next major release with the availability of Go 1.28 RC.",
       "sourceName": "Hacker News",
       "sourceUrl": "https://go.dev/doc/go1.28",
       "category": "Developer",
       "publishedAt": "2026-12-17T17:08:18.000Z"
     },
     {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "whyItMatters": "Advanced conversational models power engaging holiday workshops and interactive family experiences.",
-      "sourceName": "OpenAI News",
-      "sourceUrl": "https://openai.com/index/norad-tracks-santa-2026",
+      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+      "whyItMatters": "Apple invests heavily in domestic manufacturing for in-house modems with a multi-billion dollar Micron agreement.",
+      "sourceName": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T19:51:27.000Z"
+    },
+    {
+      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+      "whyItMatters": "European regulators impose a record DSA fine on TikTok over addictive platform design and safety concerns.",
+      "sourceName": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T18:46:25.000Z"
+    },
+    {
+      "title": "A year in milliseconds: 2026 Radar Year in Review",
+      "whyItMatters": "Cloudflare's annual review highlights dramatic shifts in internet traffic, security milestones, and bot dominance.",
+      "sourceName": "Cloudflare Blog",
+      "sourceUrl": "https://blog.cloudflare.com/radar-2026-year-in-review",
+      "category": "Infrastructure",
+      "publishedAt": "2026-12-16T14:01:07.000Z"
+    },
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "whyItMatters": "Google launches EmbeddingGemma to enable private multimodal search across complex biomedical data.",
+      "sourceName": "Google AI",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
       "category": "AI",
-      "publishedAt": "2026-12-14T20:00:00.000Z"
+      "publishedAt": "2026-12-17T17:00:00.000Z"
+    },
+    {
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "whyItMatters": "NASA aligns its human exploration framework with national space policy to accelerate lunar and Mars missions.",
+      "sourceName": "NASA Breaking News",
+      "sourceUrl": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy",
+      "category": "Science",
+      "publishedAt": "2026-12-17T16:52:46.000Z"
     }
   ],
   "topics": [
     {
-      "name": "Technology",
-      "summary": "Ecosystem changes, mobile applications, regulatory compliance, and consumer hardware developments.",
-      "itemCount": 85
+      "name": "Artificial Intelligence & Models",
+      "summary": "Frontier labs and open-weight providers continue releasing advanced models, specialized agent handoffs, and multimodal tools.",
+      "itemCount": 75
     },
     {
-      "name": "AI",
-      "summary": "Frontier model releases, agentic automation frameworks, and ethical AI deployments.",
-      "itemCount": 65
+      "name": "Infrastructure & Cloud",
+      "summary": "Cloud platforms and networking providers scale artifact management, post-quantum security upgrades, and edge efficiency.",
+      "itemCount": 35
     },
     {
-      "name": "Developer",
-      "summary": "Engineering releases, programming language updates, security vulnerabilities, and tooling ecosystems.",
+      "name": "Developer Tools & Security",
+      "summary": "New developer SDKs, language releases like Go 1.28, and critical vulnerability advisories shape the engineering landscape.",
+      "itemCount": 60
+    },
+    {
+      "name": "Technology & Policy",
+      "summary": "Global regulatory actions, trade deals in semiconductor manufacturing, and hardware announcements drive tech headlines.",
       "itemCount": 50
     },
     {
-      "name": "Science",
-      "summary": "Space missions, astronomy breakthroughs, materials science, and biomedical research.",
-      "itemCount": 30
-    },
-    {
-      "name": "Infrastructure",
-      "summary": "Network security, post-quantum cryptography migrations, and cloud workload management.",
-      "itemCount": 10
+      "name": "Science & Space Exploration",
+      "summary": "Astronomical discoveries, deep space missions, and longevity research highlight ongoing scientific exploration.",
+      "itemCount": 20
     }
   ],
   "notes": []

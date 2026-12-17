@@ -1,92 +1,47 @@
 {
-  "generatedAt": "2026-12-17T06:06:17.758Z",
-  "generatedBy": "gemini-cli",
+  "generatedAt": "2026-12-17T13:18:58.456Z",
+  "generatedBy": "gemini",
   "model": "gemini-2.5-flash",
-  "narrative": "Recent technical developments highlight rapid advances in frontier AI models and cybersecurity tooling, alongside major infrastructure shifts and long-term scientific observations. Cloudflare's 2026 review reveals that automated bots now make up the majority of internet traffic, prompting renewed security postures across enterprise systems. Meanwhile, breakthrough geothermal funding and new astronomical insights underscore continuing investments in sustainable energy and deep-space discovery.",
+  "narrative": "Regulatory and legal pressures are mounting across the tech industry, highlighted by a record €1.91 billion EU fine against TikTok over addictive design and a $1 billion FTC settlement requiring Google to let schools disable AI in Search. Meanwhile, security incidents and infrastructure shifts dominate development discussions, alongside new frontier cybersecurity model releases like Google's Gemini Titanium.",
   "highlights": [
     {
+      "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
+      "whyItMatters": "Demonstrates strict European enforcement of online protection laws against compulsive platform mechanics.",
+      "sourceName": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T13:07:21.000Z"
+    },
+    {
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "whyItMatters": "Marks a massive regulatory concession and financial penalty regarding deeply integrated AI search features in educational settings.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+      "category": "Technology",
+      "publishedAt": "2026-12-16T17:39:53.000Z"
+    },
+    {
       "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "whyItMatters": "This specialized model provides state-of-the-art capabilities for identifying critical system vulnerabilities and defending enterprise infrastructure.",
+      "whyItMatters": "Expands the frontier AI race into specialized cybersecurity defense and vulnerability discovery.",
       "sourceName": "TechCrunch",
       "sourceUrl": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
       "category": "Technology",
       "publishedAt": "2026-12-16T22:01:11.000Z"
-    },
-    {
-      "title": "A year in milliseconds: 2026 Radar Year in Review",
-      "whyItMatters": "Cloudflare's annual review documents how automated web traffic became the majority of internet requests while global security standards advanced.",
-      "sourceName": "Cloudflare Blog",
-      "sourceUrl": "https://blog.cloudflare.com/radar-2026-year-in-review",
-      "category": "Infrastructure",
-      "publishedAt": "2026-12-16T14:01:07.000Z"
-    },
-    {
-      "title": "How to use evals to make GitHub Copilot more effective",
-      "whyItMatters": "Structured evaluation frameworks help development teams refine AI coding assistant behaviors for higher real-world reliability.",
-      "sourceName": "GitHub Blog",
-      "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
-      "category": "Developer",
-      "publishedAt": "2026-12-16T17:31:44.000Z"
-    },
-    {
-      "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
-      "whyItMatters": "Massive government backing accelerates clean energy generation to power expanding data centers and AI workloads sustainably.",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google",
-      "category": "Technology",
-      "publishedAt": "2026-12-16T17:17:57.000Z"
-    },
-    {
-      "title": "Terra’s Parting Shot",
-      "whyItMatters": "NASA's long-running Earth observation satellite concludes nearly 27 years of documenting global land, ocean, and atmospheric changes.",
-      "sourceName": "NASA Breaking News",
-      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot",
-      "category": "Science",
-      "publishedAt": "2026-12-17T05:00:00.000Z"
-    },
-    {
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "whyItMatters": "Startups continue to scale specialized generative video platforms amidst intensifying competition in media creation.",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T04:53:24.000Z"
-    },
-    {
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "whyItMatters": "Industry leaders are shifting focus from complex multi-layered orchestrations toward cleaner, more robust execution of real-world tasks.",
-      "sourceName": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "category": "Technology",
-      "publishedAt": "2026-12-16T16:33:19.000Z"
     }
   ],
   "topics": [
     {
-      "name": "AI",
-      "summary": "Advancements in frontier models, agentic workflows, and machine learning research across major labs.",
-      "itemCount": 65
+      "name": "Artificial Intelligence & Regulation",
+      "summary": "AI tools face increasing scrutiny, ranging from state attorney general actions and FTC settlements to safety standard allegations and automated cyber defense models.",
+      "itemCount": 10
     },
     {
-      "name": "Technology",
-      "summary": "Hardware shifts, regulatory developments, and commercial product launches spanning consumer and enterprise software.",
-      "itemCount": 85
-    },
-    {
-      "name": "Developer",
-      "summary": "Security patches, coding assistants, developer toolchains, and repository management updates.",
-      "itemCount": 40
-    },
-    {
-      "name": "Science",
-      "summary": "Earth observation milestones, astronomical imaging, and academic research breakthroughs.",
-      "itemCount": 25
-    },
-    {
-      "name": "Infrastructure",
-      "summary": "Network security policies, cloud computing updates, protocol transitions, and global internet traffic analysis.",
-      "itemCount": 25
+      "name": "Security & Infrastructure",
+      "summary": "A flurry of vulnerability patches, data breaches, and infrastructure reports—including Cloudflare's finding that bots now outnumber humans—highlight ongoing digital security challenges.",
+      "itemCount": 8
     }
   ],
-  "notes": []
+  "notes": [
+    "Financial figures vary slightly across reporting sources due to currency conversion rates (e.g., €1.91 billion vs. $1.6 billion)."
+  ]
 }

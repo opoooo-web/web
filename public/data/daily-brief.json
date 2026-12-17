@@ -1,47 +1,92 @@
 {
-  "generatedAt": "2026-12-17T13:18:58.456Z",
-  "generatedBy": "gemini",
+  "generatedAt": "2026-12-17T19:04:11.026Z",
+  "generatedBy": "gemini-cli",
   "model": "gemini-2.5-flash",
-  "narrative": "Regulatory and legal pressures are mounting across the tech industry, highlighted by a record €1.91 billion EU fine against TikTok over addictive design and a $1 billion FTC settlement requiring Google to let schools disable AI in Search. Meanwhile, security incidents and infrastructure shifts dominate development discussions, alongside new frontier cybersecurity model releases like Google's Gemini Titanium.",
+  "narrative": "Today's briefing captures significant developments across artificial intelligence, infrastructure resilience, and technology regulation, highlighted by Mistral's new open models, major EU antitrust and compliance fines, and breakthroughs in developer tooling and materials science. Frontier labs continue expanding reasoning and multimodal agent capabilities while facing new regulatory and security scrutiny. Meanwhile, network traffic trends and open-source infrastructure updates underscore a rapidly evolving digital landscape.",
   "highlights": [
     {
-      "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
-      "whyItMatters": "Demonstrates strict European enforcement of online protection laws against compulsive platform mechanics.",
-      "sourceName": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
-      "category": "Technology",
-      "publishedAt": "2026-12-17T13:07:21.000Z"
+      "title": "Mistral 5 Nano and Flash",
+      "whyItMatters": "Mistral's new open-weight models deliver high efficiency and performance to rival competitors at the AI frontier.",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://mistral.ai/news/mistral-5",
+      "category": "Developer",
+      "publishedAt": "2026-12-17T18:33:57.000Z"
     },
     {
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "whyItMatters": "Marks a massive regulatory concession and financial penalty regarding deeply integrated AI search features in educational settings.",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+      "whyItMatters": "European regulators enforce strict Digital Services Act rules regarding addictive design and user safety.",
+      "sourceName": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law",
       "category": "Technology",
-      "publishedAt": "2026-12-16T17:39:53.000Z"
+      "publishedAt": "2026-12-17T18:46:25.000Z"
     },
     {
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "whyItMatters": "Expands the frontier AI race into specialized cybersecurity defense and vulnerability discovery.",
+      "title": "Google Finance lands on iPhone with a dedicated iOS app",
+      "whyItMatters": "Users gain dedicated mobile access to portfolio tracking and instant financial insights on iOS.",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+      "sourceUrl": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app",
       "category": "Technology",
-      "publishedAt": "2026-12-16T22:01:11.000Z"
+      "publishedAt": "2026-12-17T19:01:29.000Z"
+    },
+    {
+      "title": "A newly discovered material superconducts at a record-breaking 0°C",
+      "whyItMatters": "Room-temperature superconductivity advancements promise transformative efficiency for power transmission and computing.",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
+      "category": "Developer",
+      "publishedAt": "2026-12-17T17:45:38.000Z"
+    },
+    {
+      "title": "A year in milliseconds: 2026 Radar Year in Review",
+      "whyItMatters": "Cloudflare's annual review highlights automated bot traffic surpassing human requests across global web infrastructure.",
+      "sourceName": "Cloudflare Blog",
+      "sourceUrl": "https://blog.cloudflare.com/radar-2026-year-in-review",
+      "category": "Infrastructure",
+      "publishedAt": "2026-12-16T14:01:07.000Z"
+    },
+    {
+      "title": "Go 1.28 Release Candidate is released",
+      "whyItMatters": "Go developers can now test new runtime improvements, tooling enhancements, and feature updates.",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://go.dev/doc/go1.28",
+      "category": "Developer",
+      "publishedAt": "2026-12-17T17:08:18.000Z"
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "whyItMatters": "Advanced conversational models power engaging holiday workshops and interactive family experiences.",
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/index/norad-tracks-santa-2026",
+      "category": "AI",
+      "publishedAt": "2026-12-14T20:00:00.000Z"
     }
   ],
   "topics": [
     {
-      "name": "Artificial Intelligence & Regulation",
-      "summary": "AI tools face increasing scrutiny, ranging from state attorney general actions and FTC settlements to safety standard allegations and automated cyber defense models.",
-      "itemCount": 10
+      "name": "Technology",
+      "summary": "Ecosystem changes, mobile applications, regulatory compliance, and consumer hardware developments.",
+      "itemCount": 85
     },
     {
-      "name": "Security & Infrastructure",
-      "summary": "A flurry of vulnerability patches, data breaches, and infrastructure reports—including Cloudflare's finding that bots now outnumber humans—highlight ongoing digital security challenges.",
-      "itemCount": 8
+      "name": "AI",
+      "summary": "Frontier model releases, agentic automation frameworks, and ethical AI deployments.",
+      "itemCount": 65
+    },
+    {
+      "name": "Developer",
+      "summary": "Engineering releases, programming language updates, security vulnerabilities, and tooling ecosystems.",
+      "itemCount": 50
+    },
+    {
+      "name": "Science",
+      "summary": "Space missions, astronomy breakthroughs, materials science, and biomedical research.",
+      "itemCount": 30
+    },
+    {
+      "name": "Infrastructure",
+      "summary": "Network security, post-quantum cryptography migrations, and cloud workload management.",
+      "itemCount": 10
     }
   ],
-  "notes": [
-    "Financial figures vary slightly across reporting sources due to currency conversion rates (e.g., €1.91 billion vs. $1.6 billion)."
-  ]
+  "notes": []
 }

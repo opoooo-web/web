@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:30:24.219Z",
+  "generatedAt": "2026-12-19T22:14:38.669Z",
   "totalItems": 240,
   "pageSize": 30,
   "totalPages": 8,
@@ -14,12 +14,12 @@
     {
       "name": "OpenAI News",
       "category": "AI",
-      "count": 54
+      "count": 51
     },
     {
       "name": "Hugging Face Blog",
       "category": "AI",
-      "count": 33
+      "count": 28
     },
     {
       "name": "Ars Technica",
@@ -44,7 +44,7 @@
     {
       "name": "Cloudflare Blog",
       "category": "Infrastructure",
-      "count": 19
+      "count": 18
     },
     {
       "name": "NVIDIA Blog",
@@ -62,6 +62,11 @@
       "count": 10
     },
     {
+      "name": "NASA Breaking News",
+      "category": "Science",
+      "count": 10
+    },
+    {
       "name": "The Verge",
       "category": "Technology",
       "count": 10
@@ -69,14 +74,8 @@
     {
       "name": "AWS News Blog",
       "category": "Infrastructure",
-      "count": 6
+      "count": 5
     }
   ],
-  "errors": [
-    {
-      "sourceId": "nasa-breaking-news",
-      "sourceName": "NASA Breaking News",
-      "message": "HTTP 429"
-    }
-  ]
+  "errors": []
 }

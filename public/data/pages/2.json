@@ -5,10 +5,50 @@
   "totalItems": 240,
   "items": [
     {
+      "id": "hacker-news:https://www.cockroachlabs.com/blog/source-code-protection",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection",
+      "summary": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 385 # Comments: 233",
+      "publishedAt": "2026-12-18T20:50:26.000Z",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "category": "Developer"
+    },
+    {
+      "id": "ars-technica:https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation",
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation",
+      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+      "publishedAt": "2026-12-18T20:48:59.000Z",
+      "sourceId": "ars-technica",
+      "sourceName": "Ars Technica",
+      "category": "Technology"
+    },
+    {
+      "id": "techcrunch:https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "publishedAt": "2026-12-18T20:48:26.000Z",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "id": "nasa-breaking-news:https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
+      "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.&#160; Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta&#160;Space in collaboration with NASA, [&#8230;]",
+      "publishedAt": "2026-12-18T20:21:49.000Z",
+      "sourceId": "nasa-breaking-news",
+      "sourceName": "NASA Breaking News",
+      "category": "Science"
+    },
+    {
       "id": "hacker-news:https://bongo.cat",
       "title": "Bongo Cat",
       "url": "https://bongo.cat",
-      "summary": "Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 229 # Comments: 36",
+      "summary": "Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 319 # Comments: 60",
       "publishedAt": "2026-12-18T20:06:49.000Z",
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -18,7 +58,7 @@
       "id": "hacker-news:https://github.com/V3sr/chonk.cpp",
       "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
       "url": "https://github.com/V3sr/chonk.cpp",
-      "summary": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 262 # Comments: 85",
+      "summary": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 341 # Comments: 101",
       "publishedAt": "2026-12-18T19:57:18.000Z",
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -75,20 +115,10 @@
       "category": "Technology"
     },
     {
-      "id": "hacker-news:https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-      "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 426 # Comments: 79",
-      "publishedAt": "2026-12-18T18:20:59.000Z",
-      "sourceId": "hacker-news",
-      "sourceName": "Hacker News",
-      "category": "Developer"
-    },
-    {
       "id": "hacker-news:https://project-elyx.github.io/ATor",
       "title": "Anna's Archive Torrent Swarm Triage",
       "url": "https://project-elyx.github.io/ATor",
-      "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1014 # Comments: 295",
+      "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1262 # Comments: 340",
       "publishedAt": "2026-12-18T18:06:01.000Z",
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -98,7 +128,7 @@
       "id": "hacker-news:https://github.com/emberian/swarmholler",
       "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
       "url": "https://github.com/emberian/swarmholler",
-      "summary": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.\" Comments URL: https://news.ycombinator.com/item?id=50954980 Points: 259 # Comments: 18",
+      "summary": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.\" Comments URL: https://news.ycombinator.com/item?id=50954980 Points: 319 # Comments: 26",
       "publishedAt": "2026-12-18T18:04:36.000Z",
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -185,16 +215,6 @@
       "category": "Science"
     },
     {
-      "id": "hacker-news:https://rohan.padhye.org/posts/peer-review-is-broken.html",
-      "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
-      "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
-      "summary": "Article URL: https://rohan.padhye.org/posts/peer-review-is-broken.html Comments URL: https://news.ycombinator.com/item?id=50953837 Points: 127 # Comments: 94",
-      "publishedAt": "2026-12-18T16:48:29.000Z",
-      "sourceId": "hacker-news",
-      "sourceName": "Hacker News",
-      "category": "Developer"
-    },
-    {
       "id": "cloudflare-blog:https://blog.cloudflare.com/bgp-during-rpki-outage",
       "title": "Observing BGP during an RPKI outage",
       "url": "https://blog.cloudflare.com/bgp-during-rpki-outage",
@@ -218,7 +238,7 @@
       "id": "hacker-news:https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
       "title": "Gemini Helium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
-      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 655 # Comments: 543",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 734 # Comments: 606",
       "publishedAt": "2026-12-18T16:33:12.000Z",
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -228,7 +248,7 @@
       "id": "hacker-news:https://github.com/anthropics/rattle",
       "title": "Anthropic's Rattle Language",
       "url": "https://github.com/anthropics/rattle",
-      "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 622 # Comments: 371",
+      "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 707 # Comments: 400",
       "publishedAt": "2026-12-18T16:15:01.000Z",
       "sourceId": "hacker-news",
       "sourceName": "Hacker News",
@@ -283,26 +303,6 @@
       "sourceId": "ars-technica",
       "sourceName": "Ars Technica",
       "category": "Technology"
-    },
-    {
-      "id": "nasa-breaking-news:https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts",
-      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts",
-      "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons.&#160; The multi-phase program funds early-stage ideas that could transform future NASA missions [&#8230;]",
-      "publishedAt": "2026-12-18T15:42:24.000Z",
-      "sourceId": "nasa-breaking-news",
-      "sourceName": "NASA Breaking News",
-      "category": "Science"
-    },
-    {
-      "id": "nasa-breaking-news:https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2",
-      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2",
-      "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is [&#8230;]",
-      "publishedAt": "2026-12-18T15:27:54.000Z",
-      "sourceId": "nasa-breaking-news",
-      "sourceName": "NASA Breaking News",
-      "category": "Science"
     }
   ]
 }

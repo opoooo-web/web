@@ -5,6 +5,56 @@
   "totalItems": 240,
   "items": [
     {
+      "id": "the-verge:https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230;]",
+      "publishedAt": "2026-12-20T11:59:15.000Z",
+      "sourceId": "the-verge",
+      "sourceName": "The Verge",
+      "category": "Technology"
+    },
+    {
+      "id": "hacker-news:https://fahrplan.events.ccc.de/congress/2026/fahrplan",
+      "title": "40C3 – Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan",
+      "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 226 # Comments: 41",
+      "publishedAt": "2026-12-20T10:20:00.000Z",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "category": "Developer"
+    },
+    {
+      "id": "hacker-news:https://news.ycombinator.com/item?id=50975131",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "summary": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: https://canvasbrowser.io Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to enter \"Focus mode\" and browse normally. It's free, still suuuper early and currently only available on macOS 15+ (Apple silicon). Multi-platform support is my number one priority. The macOS app is built in Swift, the canvas engine is written in Rust and Chromium powers the web rendering. This side project was also an excuse to get back into Swift (so much has changed since 2014!) I'm not sure this is a better UX for everyone, but I've been really enjoying it for deep research. I don't necessarily want to open fewer tabs; I just want to remember why I opened them in the first place. I'd love to hear what you think, good or bad! Comments URL: https://news.ycombinator.com/item?id=50975131 Points: 428 # Comments: 190",
+      "publishedAt": "2026-12-20T09:50:06.000Z",
+      "sourceId": "hacker-news",
+      "sourceName": "Hacker News",
+      "category": "Developer"
+    },
+    {
+      "id": "nasa-breaking-news:https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets",
+      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets",
+      "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year [&#8230;]",
+      "publishedAt": "2026-12-20T05:05:00.000Z",
+      "sourceId": "nasa-breaking-news",
+      "sourceName": "NASA Breaking News",
+      "category": "Science"
+    },
+    {
+      "id": "ars-technica:https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages",
+      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "publishedAt": "2026-12-19T21:46:30.000Z",
+      "sourceId": "ars-technica",
+      "sourceName": "Ars Technica",
+      "category": "Technology"
+    },
+    {
       "id": "techcrunch:https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban",
       "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
       "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban",
@@ -33,16 +83,6 @@
       "sourceId": "techcrunch",
       "sourceName": "TechCrunch",
       "category": "Technology"
-    },
-    {
-      "id": "hacker-news:https://news.ycombinator.com/item?id=50968353",
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and: > Details: [bio] There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool. What's surprising is that Fable 5.2 continues to work (for now). There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time. tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code. Comments URL: https://news.ycombinator.com/item?id=50968353 Points: 1792 # Comments: 535",
-      "publishedAt": "2026-12-19T18:29:30.000Z",
-      "sourceId": "hacker-news",
-      "sourceName": "Hacker News",
-      "category": "Developer"
     },
     {
       "id": "the-verge:https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
@@ -95,16 +135,6 @@
       "category": "Technology"
     },
     {
-      "id": "hacker-news:https://www.youtube.com/watch?v=t78lDbjub_c",
-      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
-      "summary": "Article URL: https://www.youtube.com/watch?v=t78lDbjub_c Comments URL: https://news.ycombinator.com/item?id=50965179 Points: 110 # Comments: 13",
-      "publishedAt": "2026-12-19T14:15:53.000Z",
-      "sourceId": "hacker-news",
-      "sourceName": "Hacker News",
-      "category": "Developer"
-    },
-    {
       "id": "the-verge:https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
       "title": "Of course AI can’t make GTA VI",
       "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
@@ -120,16 +150,6 @@
       "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
       "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they [&#8230;]",
       "publishedAt": "2026-12-19T14:00:00.000Z",
-      "sourceId": "the-verge",
-      "sourceName": "The Verge",
-      "category": "Technology"
-    },
-    {
-      "id": "the-verge:https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "title": "Our favorite Installer things of 2026",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary [&#8230;]",
-      "publishedAt": "2026-12-19T13:00:00.000Z",
       "sourceId": "the-verge",
       "sourceName": "The Verge",
       "category": "Technology"
@@ -173,16 +193,6 @@
       "sourceId": "techcrunch",
       "sourceName": "TechCrunch",
       "category": "Technology"
-    },
-    {
-      "id": "hacker-news:https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video",
-      "title": "The next version of Bluetooth will stream video",
-      "url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video",
-      "summary": "Article URL: https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/ Comments URL: https://news.ycombinator.com/item?id=50960527 Points: 80 # Comments: 57",
-      "publishedAt": "2026-12-19T02:13:35.000Z",
-      "sourceId": "hacker-news",
-      "sourceName": "Hacker News",
-      "category": "Developer"
     },
     {
       "id": "techcrunch:https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves",
@@ -293,16 +303,6 @@
       "sourceId": "techcrunch",
       "sourceName": "TechCrunch",
       "category": "Technology"
-    },
-    {
-      "id": "nasa-breaking-news:https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
-      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
-      "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.&#160; Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta&#160;Space in collaboration with NASA, [&#8230;]",
-      "publishedAt": "2026-12-18T20:21:49.000Z",
-      "sourceId": "nasa-breaking-news",
-      "sourceName": "NASA Breaking News",
-      "category": "Science"
     }
   ]
 }

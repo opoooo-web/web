@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T09:02:49.181Z",
+  "generatedAt": "2026-12-22T16:53:53.953Z",
   "totalItems": 240,
   "pageSize": 30,
   "totalPages": 8,
@@ -14,21 +14,16 @@
     {
       "name": "OpenAI News",
       "category": "AI",
-      "count": 62
+      "count": 55
     },
     {
       "name": "Hugging Face Blog",
       "category": "AI",
-      "count": 34
+      "count": 26
     },
     {
       "name": "Ars Technica",
       "category": "Technology",
-      "count": 20
-    },
-    {
-      "name": "Cloudflare Blog",
-      "category": "Infrastructure",
       "count": 20
     },
     {
@@ -37,14 +32,24 @@
       "count": 20
     },
     {
+      "name": "Hacker News",
+      "category": "Developer",
+      "count": 20
+    },
+    {
       "name": "TechCrunch",
       "category": "Technology",
       "count": 20
     },
     {
+      "name": "Cloudflare Blog",
+      "category": "Infrastructure",
+      "count": 18
+    },
+    {
       "name": "NVIDIA Blog",
       "category": "AI",
-      "count": 18
+      "count": 17
     },
     {
       "name": "GitHub Blog",
@@ -69,14 +74,8 @@
     {
       "name": "AWS News Blog",
       "category": "Infrastructure",
-      "count": 6
+      "count": 4
     }
   ],
-  "errors": [
-    {
-      "sourceId": "hacker-news",
-      "sourceName": "Hacker News",
-      "message": "fetch failed"
-    }
-  ]
+  "errors": []
 }

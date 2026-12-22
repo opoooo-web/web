@@ -1,86 +1,92 @@
 {
-  "generatedAt": "2026-12-22T09:02:49.181Z",
-  "generatedBy": "local-fallback",
-  "model": null,
-  "narrative": "This briefing cycle is led by AI, Technology, Infrastructure. The summary is generated from source metadata and highlights the strongest signals available in this update.",
+  "generatedAt": "2026-12-22T16:53:53.953Z",
+  "generatedBy": "gemini-cli",
+  "model": "gemini-2.5-flash",
+  "narrative": "Today's technology landscape highlights the rapid expansion of autonomous coding agents and multi-agent coordination frameworks across mobile and enterprise platforms. Meanwhile, infrastructure providers roll out advanced edge defenses and rate-limiting systems, even as questions persist regarding AI search traffic impacts and security model guardrails.",
   "highlights": [
     {
-      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-      "whyItMatters": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and [&#8230;]",
-      "sourceName": "NASA Breaking News",
-      "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia",
-      "category": "Science",
-      "publishedAt": "2026-12-22T05:05:00.000Z"
-    },
-    {
-      "title": "Is SpaceX&#039;s Starship finally \"operational\"? Yes, with a few caveats.",
-      "whyItMatters": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
-      "sourceName": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "whyItMatters": "Developers can now manage coding tasks and review pull requests directly from mobile devices.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
       "category": "Technology",
-      "publishedAt": "2026-12-22T03:49:39.000Z"
+      "publishedAt": "2026-12-22T16:41:50.000Z"
     },
     {
-      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-      "whyItMatters": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]",
-      "sourceName": "NASA Breaking News",
-      "sourceUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande",
-      "category": "Science",
-      "publishedAt": "2026-12-21T23:43:48.000Z"
-    },
-    {
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "whyItMatters": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
+      "title": "Meta Muses can now talk to each other",
+      "whyItMatters": "Personal AI agents can now communicate and coordinate background tasks across social circles.",
       "sourceName": "The Verge",
-      "sourceUrl": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "sourceUrl": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
       "category": "Technology",
-      "publishedAt": "2026-12-21T23:05:26.000Z"
+      "publishedAt": "2026-12-22T10:41:22.000Z"
     },
     {
-      "title": "Congress approves warrantless surveillance — but swears change is coming",
-      "whyItMatters": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to [&#8230;]",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "whyItMatters": "Acknowledgment by tech giants highlights the growing impact of AI-driven search on web publisher traffic.",
       "sourceName": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "sourceUrl": "https://www.theverge.com/tech/1060907/google-admits-ai-search-reducing-search-traffic-websites",
       "category": "Technology",
-      "publishedAt": "2026-12-21T22:37:01.000Z"
+      "publishedAt": "2026-12-22T13:27:18.000Z"
     },
     {
-      "title": "EFF&#039;s new browser extension strips Google and Bing down to Just the Links",
-      "whyItMatters": "A clever workaround strips AI summaries while preserving useful search tools.",
-      "sourceName": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links",
+      "title": "Introducing global rate limiting",
+      "whyItMatters": "Tiered edge replication helps secure origin servers against large-scale distributed attacks without hurting performance.",
+      "sourceName": "Cloudflare Blog",
+      "sourceUrl": "https://blog.cloudflare.com/global-rate-limiting",
+      "category": "Infrastructure",
+      "publishedAt": "2026-12-21T14:00:00.000Z"
+    },
+    {
+      "title": "Space Out in the Large Magellanic Cloud",
+      "whyItMatters": "New telescope imagery captures our neighboring satellite galaxy in unprecedented detail.",
+      "sourceName": "NASA Breaking News",
+      "sourceUrl": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud",
+      "category": "Science",
+      "publishedAt": "2026-12-22T15:57:10.000Z"
+    },
+    {
+      "title": "Linux on Apple Silicon M1-M6",
+      "whyItMatters": "Expanded hardware support brings native Linux capabilities to modern Apple Silicon architectures.",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://aurorasilicon.org",
+      "category": "Developer",
+      "publishedAt": "2026-12-22T13:38:26.000Z"
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "whyItMatters": "Defenders gain access to specialized tools to patch vulnerabilities more quickly against evolving threats.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
       "category": "Technology",
-      "publishedAt": "2026-12-21T22:11:56.000Z"
+      "publishedAt": "2026-12-21T21:35:40.000Z"
     }
   ],
   "topics": [
     {
-      "name": "AI",
-      "summary": "134 source-linked updates, led by Hugging Face Blog.",
-      "itemCount": 134
+      "name": "Artificial Intelligence",
+      "summary": "Rapid advancements in autonomous agents, frontier models, and multi-agent systems are transforming software development and enterprise workflows.",
+      "itemCount": 118
     },
     {
       "name": "Technology",
-      "summary": "50 source-linked updates, led by Ars Technica.",
+      "summary": "New consumer hardware releases, mobile AI integrations, and ongoing policy or regulatory battles shape the tech landscape.",
       "itemCount": 50
     },
     {
-      "name": "Infrastructure",
-      "summary": "26 source-linked updates, led by Cloudflare Blog.",
-      "itemCount": 26
+      "name": "Developer & Engineering",
+      "summary": "Open-source tooling, collaborative coding agents, and developer platform updates are empowering engineers to build faster.",
+      "itemCount": 30
     },
     {
-      "name": "Science",
-      "summary": "20 source-linked updates, led by NASA Breaking News.",
+      "name": "Infrastructure & Security",
+      "summary": "Global rate limiting, zero-trust cryptographic upgrades, and cloud resilience protocols protect critical network backbones.",
+      "itemCount": 22
+    },
+    {
+      "name": "Science & Space",
+      "summary": "Stunning telescope imagery from space missions and ongoing biological AI research continue to push the boundaries of scientific discovery.",
       "itemCount": 20
-    },
-    {
-      "name": "Developer",
-      "summary": "10 source-linked updates, led by GitHub Blog.",
-      "itemCount": 10
     }
   ],
-  "notes": [
-    "Gemini HTTP 503"
-  ]
+  "notes": []
 }

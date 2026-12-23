@@ -1,92 +1,47 @@
 {
-  "generatedAt": "2026-12-23T10:17:16.890Z",
-  "generatedBy": "gemini-cli",
+  "generatedAt": "2026-12-23T17:27:49.397Z",
+  "generatedBy": "gemini",
   "model": "gemini-2.5-flash",
-  "narrative": "This briefing cycle synthesizes major signals across artificial intelligence, core infrastructure, and developer ecosystems. Leading updates showcase significant model releases, cloud advancements, and scientific breakthroughs. Builders and operators can utilize these verified signals to monitor fast-moving technological trends.",
+  "narrative": "Recent tech industry developments highlight escalating security and supply chain challenges, led by a 3,000% surge in AI-driven cyberattack response calls reported by Cloudflare. Meanwhile, hardware and space milestones push forward as SpaceX successfully recovers a Starship rocket and booster together, and global trade tensions threaten upcoming semiconductor production.",
   "highlights": [
     {
-      "title": "The PhD System in Mathematics",
-      "whyItMatters": "Article URL: https://xenaproject.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab",
-      "category": "Developer",
-      "publishedAt": "2026-12-23T09:36:47.000Z"
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "whyItMatters": "Demonstrates a massive escalation in automated, AI-driven security threats targeting production and non-production infrastructure.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+      "category": "Technology",
+      "publishedAt": "2026-12-23T16:43:29.000Z"
     },
     {
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "whyItMatters": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/item?id=51020354",
-      "category": "Developer",
-      "publishedAt": "2026-12-23T08:57:45.000Z"
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "whyItMatters": "Marks a major leap toward fully operational, scalable heavy-lift rocketry and reusable space infrastructure.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-starship-booster-together",
+      "category": "Technology",
+      "publishedAt": "2026-12-22T20:30:12.000Z"
     },
     {
-      "title": "Show HN: Rarewords – How rare is your voacbulary?",
-      "whyItMatters": "Article URL: https://pzlgames.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://pzlgames.com/games/rarewords",
-      "category": "Developer",
-      "publishedAt": "2026-12-23T08:34:17.000Z"
-    },
-    {
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "whyItMatters": "Claude has gotten out of control.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://news.ycombinator.com/item?id=51019938",
-      "category": "Developer",
-      "publishedAt": "2026-12-23T08:07:08.000Z"
-    },
-    {
-      "title": "Microsoft's 1.4B Buildings",
-      "whyItMatters": "Article URL: https://tech.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-      "category": "Developer",
-      "publishedAt": "2026-12-23T07:44:01.000Z"
-    },
-    {
-      "title": "Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell",
-      "whyItMatters": "Hello HN! For the past week I've been working on Elda, a small Erlang dialect with a cleaner syntax: fewer separators, fewer keywords, and operators that work as in most languages.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://github.com/otthe/elda",
-      "category": "Developer",
-      "publishedAt": "2026-12-23T07:13:13.000Z"
-    },
-    {
-      "title": "Baldur's Gate II",
-      "whyItMatters": "Article URL: https://www.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://www.filfre.net/2026/12/baldurs-gate-ii",
-      "category": "Developer",
-      "publishedAt": "2026-12-23T07:10:24.000Z"
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "whyItMatters": "Global trade friction and prospective rare earth restrictions threaten to bottleneck worldwide semiconductor manufacturing.",
+      "sourceName": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
+      "category": "Technology",
+      "publishedAt": "2026-12-23T17:22:03.000Z"
     }
   ],
   "topics": [
     {
-      "name": "AI",
-      "summary": "Recent developments in ai featuring updates from OpenAI News.",
-      "itemCount": 117
+      "name": "Artificial Intelligence & Security",
+      "summary": "AI tools are accelerating threat actors and introducing agentic hacking frameworks, prompting defensive platforms like Cloudflare to release autonomous web application firewalls.",
+      "itemCount": 5
     },
     {
-      "name": "Technology",
-      "summary": "Recent developments in technology featuring updates from Ars Technica.",
-      "itemCount": 50
-    },
-    {
-      "name": "Developer",
-      "summary": "Recent developments in developer featuring updates from Hacker News.",
-      "itemCount": 30
-    },
-    {
-      "name": "Infrastructure",
-      "summary": "Recent developments in infrastructure featuring updates from Cloudflare Blog.",
-      "itemCount": 23
-    },
-    {
-      "name": "Science",
-      "summary": "Recent developments in science featuring updates from NASA Breaking News.",
-      "itemCount": 20
+      "name": "Space Exploration & Hardware",
+      "summary": "Commercial spaceflight continues to advance with SpaceX's milestone Starship booster recovery, while NASA tackles station thermal issues and rolls out Artemis hardware.",
+      "itemCount": 6
     }
   ],
-  "notes": []
+  "notes": [
+    "Headlines and source URLs reflect reporting from late December 2026."
+  ]
 }

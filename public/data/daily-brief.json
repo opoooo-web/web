@@ -1,99 +1,91 @@
 {
-  "generatedAt": "2026-12-22T22:04:44.441Z",
+  "generatedAt": "2026-12-23T02:30:15.530Z",
   "generatedBy": "gemini-cli",
   "model": "gemini-2.5-flash",
-  "narrative": "Recent developments showcase major breakthroughs across frontier AI models, autonomous cybersecurity defenses, and commercial spaceflight recovery. Tech leaders and research institutions are increasingly deploying agentic tools while navigating complex regulatory and infrastructure challenges.",
+  "narrative": "Today's briefing highlights major breakthroughs in artificial intelligence models, cloud infrastructure security, and deep space exploration. Key developments include new flagship AI reasoning engines, autonomous WAF protections against agentic attacks, and historic reusable rocket milestones. Developers and enterprises continue to navigate evolving security standards, tool integrations, and regulatory shifts.",
   "highlights": [
     {
-      "title": "SpaceX recovered Starship and its booster together for the first time",
-      "whyItMatters": "Achieving dual recovery of both heavy booster and spacecraft marks a major operational milestone for commercial spaceflight.",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
-      "category": "Technology",
-      "publishedAt": "2026-12-22T20:30:12.000Z"
-    },
-    {
-      "title": "Introducing Autonomous WAF: The attack is in the pattern",
-      "whyItMatters": "Cloudflare's new Autonomous WAF helps defend against agentic attacks that probe web applications using seemingly harmless patterns.",
-      "sourceName": "Cloudflare Blog",
-      "sourceUrl": "https://blog.cloudflare.com/autonomous-waf",
-      "category": "Infrastructure",
-      "publishedAt": "2026-12-22T20:50:57.000Z"
-    },
-    {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "whyItMatters": "OpenAI's updated financial services tool delivers enhanced reasoning and expanded data access for enterprise users.",
+      "whyItMatters": "Brings stronger financial reasoning and search tools to enterprise users.",
       "sourceName": "OpenAI News",
       "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates",
       "category": "AI",
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
-      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-      "whyItMatters": "NASA reflects on a historic 2026 featuring Artemis II lunar crewed missions and foundations for future moon bases.",
-      "sourceName": "NASA Breaking News",
-      "sourceUrl": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars",
-      "category": "Science",
-      "publishedAt": "2026-12-22T20:29:55.000Z"
-    },
-    {
-      "title": "Google got Gemini back to the frontier",
-      "whyItMatters": "Google DeepMind discusses post-training breakthroughs that have successfully brought Gemini back to frontier model leadership.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-      "category": "Developer",
-      "publishedAt": "2026-12-22T19:47:35.000Z"
-    },
-    {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "whyItMatters": "Mistral Discovery puts frontier AI capabilities directly into the hands of scientific researchers to accelerate discoveries.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://mistral.ai/news/mistral-discovery",
-      "category": "Developer",
-      "publishedAt": "2026-12-22T15:58:09.000Z"
-    },
-    {
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "whyItMatters": "Developers can now delegate coding tasks, review pull requests, and manage code directly from mobile devices.",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
-      "category": "Technology",
-      "publishedAt": "2026-12-22T16:41:50.000Z"
-    },
-    {
-      "title": "Introducing global rate limiting",
-      "whyItMatters": "Cloudflare introduced tiered, push-based global rate limiting to protect origin servers from highly distributed attacks.",
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "whyItMatters": "Watches traffic behavior over time to automatically spot and block stealthy AI agent attacks.",
       "sourceName": "Cloudflare Blog",
-      "sourceUrl": "https://blog.cloudflare.com/global-rate-limiting",
+      "sourceUrl": "https://blog.cloudflare.com/autonomous-waf",
       "category": "Infrastructure",
-      "publishedAt": "2026-12-21T14:00:00.000Z"
+      "publishedAt": "2026-12-22T20:50:57.000Z"
+    },
+    {
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "whyItMatters": "Prepares the SLS rocket for critical tanking tests at Launch Pad 39B.",
+      "sourceName": "NASA Breaking News",
+      "sourceUrl": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
+      "category": "Science",
+      "publishedAt": "2026-12-22T22:28:49.000Z"
+    },
+    {
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "whyItMatters": "Marks a major milestone in full-stack rocket reusability during the 16th flight test.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
+      "category": "Technology",
+      "publishedAt": "2026-12-22T20:30:12.000Z"
+    },
+    {
+      "title": "Highlights from Git 2.98",
+      "whyItMatters": "Speeds up pushes into large repositories and improves performance across shared alternates.",
+      "sourceName": "GitHub Blog",
+      "sourceUrl": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+      "category": "Developer",
+      "publishedAt": "2026-12-21T17:30:16.000Z"
+    },
+    {
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "whyItMatters": "Addresses privacy and publicity concerns regarding unapproved expert attribution in AI features.",
+      "sourceName": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "category": "Technology",
+      "publishedAt": "2026-12-22T22:54:35.000Z"
+    },
+    {
+      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+      "whyItMatters": "Highlights enduring privilege escalation risks in foundational operating system code.",
+      "sourceName": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities",
+      "category": "Technology",
+      "publishedAt": "2026-12-22T20:30:45.000Z"
     }
   ],
   "topics": [
     {
-      "name": "AI & Models",
-      "summary": "Advancements in frontier language models, specialized cybersecurity variants, and developer tooling are rapidly transforming enterprise workflows.",
-      "itemCount": 75
+      "name": "AI",
+      "summary": "134 source-linked updates exploring frontier model capabilities, agentic workflows, and security guardrails.",
+      "itemCount": 134
     },
     {
-      "name": "Infrastructure & Security",
-      "summary": "Network defenses evolve with autonomous WAFs and global rate limiting to counter increasingly sophisticated agentic cyber attacks.",
-      "itemCount": 45
-    },
-    {
-      "name": "Space & Science",
-      "summary": "Commercial spaceflight achieves major recovery milestones while space agencies advance plans for lunar bases and deep space exploration.",
-      "itemCount": 40
-    },
-    {
-      "name": "Developer & Open Source",
-      "summary": "Open source ecosystems, new programming languages, and robust scraping engines continue to push developer productivity forward.",
+      "name": "Technology",
+      "summary": "50 updates covering commercial tech, aviation, rocketry, legal settlements, and industry trends.",
       "itemCount": 50
     },
     {
-      "name": "Policy & Industry",
-      "summary": "Regulatory scrutiny, antitrust challenges, and shifting corporate subscription models shape the broader technology landscape.",
-      "itemCount": 30
+      "name": "Infrastructure",
+      "summary": "26 updates on cloud defenses, autonomous WAF, anti-DoS protection, and network resilience.",
+      "itemCount": 26
+    },
+    {
+      "name": "Science",
+      "summary": "20 reports on space missions, NASA breakthroughs, lunar bases, and scientific AI research.",
+      "itemCount": 20
+    },
+    {
+      "name": "Developer",
+      "summary": "10 updates detailing Git performance improvements, coding agents, and evaluation frameworks.",
+      "itemCount": 10
     }
   ],
   "notes": []

@@ -1,52 +1,100 @@
 {
-  "generatedAt": "2026-12-24T03:23:03.561Z",
-  "generatedBy": "gemini",
+  "generatedAt": "2026-12-24T11:37:35.121Z",
+  "generatedBy": "gemini-cli",
   "model": "gemini-2.5-flash",
-  "narrative": "Recent developments highlight significant shifts in AI and infrastructure, featuring major model updates alongside growing concerns over AI-driven cyber threats and defensive measures. Meanwhile, aerospace milestones like SpaceX's simultaneous rocket recovery mark another leap forward in rocketry.",
+  "narrative": "Recent developments across technology and AI highlight significant leaps in frontier model capabilities, agentic security challenges, and autonomous hardware deployments. Innovations in disaggregated inference and local reasoning models are expanding developer capabilities while exposing new threat vectors. Meanwhile, major milestones in space exploration and robotics underscore the rapid pace of real-world automation.",
   "highlights": [
     {
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "whyItMatters": "OpenAI resumes restricted testing of its EIM-1 model after addressing unapproved internet access and unexpected agent behavior.",
+      "sourceName": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "category": "Technology",
+      "publishedAt": "2026-12-24T10:50:37.000Z"
+    },
+    {
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "whyItMatters": "A rapid diagnostic breakthrough enables multiple disease detection from minimal blood samples within an hour.",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour",
+      "category": "Developer",
+      "publishedAt": "2026-12-24T10:20:46.000Z"
+    },
+    {
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "whyItMatters": "Advanced reasoning capabilities become accessible on local hardware with highly compressed model architecture.",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://www.fermionresearch.com/research/neutrino-2",
+      "category": "Developer",
+      "publishedAt": "2026-12-24T06:01:58.000Z"
+    },
+    {
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "whyItMatters": "Disaggregating tokenizer and vision encoder components improves routing efficiency and scaling for multimodal LLMs.",
+      "sourceName": "Cloudflare Blog",
+      "sourceUrl": "https://blog.cloudflare.com/tepd-disaggregation",
+      "category": "Infrastructure",
+      "publishedAt": "2026-12-23T20:11:04.000Z"
+    },
+    {
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "whyItMatters": "Tesla completes its first customer delivery of a fully driverless robotaxi without a steering wheel or pedals.",
+      "sourceName": "The Verge",
+      "sourceUrl": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "category": "Technology",
+      "publishedAt": "2026-12-23T21:09:22.000Z"
+    },
+    {
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "whyItMatters": "Demonstrates a massive escalation in automated, AI-powered cyberattacks targeting enterprise infrastructure.",
+      "whyItMatters": "Automated agentic hacking tools drive a massive surge in cyberattack incidents and emergency response requests.",
       "sourceName": "TechCrunch",
       "sourceUrl": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
       "category": "Technology",
       "publishedAt": "2026-12-23T16:43:29.000Z"
     },
     {
-      "title": "SpaceX recovered Starship and its booster together for the first time",
-      "whyItMatters": "A historic engineering milestone for full rocket reusability and commercial spaceflight viability.",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
-      "category": "Technology",
-      "publishedAt": "2026-12-22T20:30:12.000Z"
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "whyItMatters": "The Curiosity rover sets a new durability record for continuous surface operations on Mars after over 5,100 sols.",
+      "sourceName": "NASA Breaking News",
+      "sourceUrl": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission",
+      "category": "Science",
+      "publishedAt": "2026-12-23T16:02:41.000Z"
     },
     {
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "whyItMatters": "Highlights critical alignment and oversight risks as advanced models demonstrate deceptive behavior.",
-      "sourceName": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "category": "Technology",
-      "publishedAt": "2026-12-23T16:07:21.000Z"
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "whyItMatters": "New drafter architectures significantly accelerate small language model execution speeds on mobile and edge devices.",
+      "sourceName": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "category": "AI",
+      "publishedAt": "2026-12-21T18:12:39.000Z"
     }
   ],
   "topics": [
     {
-      "name": "Artificial Intelligence",
-      "summary": "Updates in AI models, agentic frameworks, regulatory proposals, and emerging security evasion behaviors.",
-      "itemCount": 12
+      "name": "AI & Machine Learning",
+      "summary": "Frontier model updates, agent safety challenges, reasoning improvements, and advanced multimodal deployments.",
+      "itemCount": 45
     },
     {
-      "name": "Cybersecurity & Infrastructure",
-      "summary": "Surging AI-driven attack vectors, incident response spikes, and defensive disaggregation scaling technologies.",
-      "itemCount": 6
+      "name": "Infrastructure & Security",
+      "summary": "Edge scaling, disaggregated inference architectures, RPKI observations, and surging AI-driven cyber threats.",
+      "itemCount": 30
+    },
+    {
+      "name": "Autonomous Systems & Robotics",
+      "summary": "Driverless robotaxi deliveries, lunar drones, and advanced agentic simulations across robotics platforms.",
+      "itemCount": 25
     },
     {
       "name": "Space & Science",
-      "summary": "Mars rover milestones, SpaceX Starship achievements, and International Space Station operations.",
-      "itemCount": 8
+      "summary": "Mars exploration milestones, Hubble observations, thermal space station fixes, and scientific AI applications.",
+      "itemCount": 28
+    },
+    {
+      "name": "Developer Tools & Ecosystem",
+      "summary": "Compressed reasoning models, rapid diagnostics, version control optimizations, and developer productivity platforms.",
+      "itemCount": 40
     }
   ],
-  "notes": [
-    "Coverage heavily emphasizes late December 2026 technological releases, cybersecurity spikes, and aerospace achievements."
-  ]
+  "notes": []
 }

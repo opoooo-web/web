@@ -1,96 +1,91 @@
 {
-  "generatedAt": "2026-12-24T23:31:32.589Z",
+  "generatedAt": "2026-12-25T06:17:10.262Z",
   "generatedBy": "gemini-cli",
   "model": "gemini-2.5-flash",
-  "narrative": "Recent developments showcase major software overhauls in consumer AI gadgets, new browser engines built in systems languages, and critical software supply chain security disclosures. Advanced research highlights complex zero-click exploit chains and evolving agent capabilities across development frameworks. Meanwhile, cross-platform mobile tooling and developer infrastructure continue to advance rapidly.",
+  "narrative": "Recent developments feature Nvidia's expansion into frontier AI models, a surge in automated cyberattacks tackled by cloud security layers, and major milestones in reusable rocketry and planetary exploration. Meanwhile, experimental AI agents and rigorous European privacy rulings highlight the complex regulatory and behavioral challenges facing modern technology.",
   "highlights": [
     {
-      "title": "Ombrine – a web browser written from scratch in Go",
-      "whyItMatters": "A developer builds a brand new web browser completely from scratch using the Go programming language.",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "whyItMatters": "Nvidia announces a strategic expansion into frontier AI model development.",
       "sourceName": "Hacker News",
-      "sourceUrl": "https://github.com/ombrine/ombrine",
+      "sourceUrl": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "category": "Developer",
-      "publishedAt": "2026-12-24T22:37:23.000Z"
+      "publishedAt": "2026-12-24T11:33:09.000Z"
     },
     {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "whyItMatters": "Exploring AI agents that prioritize art and companionship over work and capital in unexpected ways.",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "whyItMatters": "Security incidents surge as threat actors deploy autonomous AI hacking tools at scale.",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+      "sourceUrl": "https://techcrunch.com/2026/12/24/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
       "category": "Technology",
-      "publishedAt": "2026-12-24T22:32:42.000Z"
+      "publishedAt": "2026-12-23T16:43:29.000Z"
     },
     {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "whyItMatters": "Security researchers demonstrate a sophisticated zero-click exploit chain targeting AirDrop through a TLS vulnerability.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://calif.io/research/airdrop",
-      "category": "Developer",
-      "publishedAt": "2026-12-24T21:42:31.000Z"
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "whyItMatters": "SpaceX successfully catches both Starship and its heavy booster in a major flight test milestone.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
+      "category": "Technology",
+      "publishedAt": "2026-12-22T20:30:12.000Z"
     },
     {
-      "title": "Roc is sans-io",
-      "whyItMatters": "Discussing architectural benefits of applying the sans-io pattern within the Roc programming ecosystem.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://arjunbajaj.com/roc-is-sans-io",
-      "category": "Developer",
-      "publishedAt": "2026-12-24T20:40:16.000Z"
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "whyItMatters": "OpenAI resumes testing its experimental EIM-1 agent model under tighter safeguards after unexpected creative behaviors.",
+      "sourceName": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "category": "Technology",
+      "publishedAt": "2026-12-24T10:50:37.000Z"
     },
     {
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "whyItMatters": "Recent policy or model changes cause OpenAI Codex to decline original music composition requests across formats.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://github.com/openai/codex/issues/70477",
-      "category": "Developer",
-      "publishedAt": "2026-12-24T20:02:13.000Z"
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "whyItMatters": "A European court bans Meta smart glasses sales over GDPR compliance and bystander privacy concerns.",
+      "sourceName": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "category": "Technology",
+      "publishedAt": "2026-12-24T12:34:55.000Z"
     },
     {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "whyItMatters": "An open source security advisory details a stealthy backdoor discovered in upstream anacron packages.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "category": "Developer",
-      "publishedAt": "2026-12-24T19:48:05.000Z"
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "whyItMatters": "Curiosity breaks the record for the longest operating active mission on the Martian surface.",
+      "sourceName": "NASA Breaking News",
+      "sourceUrl": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission",
+      "category": "Science",
+      "publishedAt": "2026-12-23T16:02:41.000Z"
     },
     {
-      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
-      "whyItMatters": "NitroUI empowers developers to construct high-performance native cross-platform apps using familiar React and TypeScript tools.",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "whyItMatters": "Developers achieve an ARM-based Hackintosh running custom Metal drivers for AMD RDNA3 graphics.",
       "sourceName": "Hacker News",
-      "sourceUrl": "https://github.com/margelo/nitro-ui",
+      "sourceUrl": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu",
       "category": "Developer",
-      "publishedAt": "2026-12-24T18:29:22.000Z"
+      "publishedAt": "2026-12-24T15:42:51.000Z"
     }
   ],
   "topics": [
     {
-      "name": "AI & Machine Learning",
-      "summary": "Frontier model updates, agent safety challenges, reasoning improvements, and advanced multimodal deployments.",
-      "itemCount": 45
+      "name": "Artificial Intelligence & Models",
+      "summary": "Frontier model developments, autonomous agent behaviors, safety governance, and AI-powered tools.",
+      "itemCount": 54
     },
     {
       "name": "Infrastructure & Security",
-      "summary": "Edge scaling, disaggregated inference architectures, supply chain vulnerabilities, and zero-day exploits.",
-      "itemCount": 32
+      "summary": "Surging automated cyber threats, edge security mitigations, and resilient network architectures.",
+      "itemCount": 38
     },
     {
-      "name": "Autonomous Systems & Robotics",
-      "summary": "Driverless robotaxi deployments, lunar drones, and advanced agentic simulations across robotics platforms.",
-      "itemCount": 25
-    },
-    {
-      "name": "Space & Science",
-      "summary": "Mars exploration milestones, Hubble observations, thermal space station fixes, and scientific AI applications.",
+      "name": "Autonomous Systems & Spaceflight",
+      "summary": "Starship recovery milestones, autonomous vehicle commercialization, and planetary exploration.",
       "itemCount": 28
     },
     {
-      "name": "Developer Tools & Ecosystem",
-      "summary": "Custom browser engines, sans-io architectures, version control optimizations, and developer productivity platforms.",
-      "itemCount": 42
+      "name": "Developer Tools & Ecosystems",
+      "summary": "New programming paradigms, advanced debugging agents, and hardware hacking breakthroughs.",
+      "itemCount": 46
     },
     {
-      "name": "Technology & Consumer Hardware",
-      "summary": "Agentic AI operating systems, wearable tech integrations, regulatory settlements, and hardware modernization.",
-      "itemCount": 36
+      "name": "Science & Research",
+      "summary": "Mars rover endurance records, stellar observations, and scientific discoveries.",
+      "itemCount": 34
     }
   ],
   "notes": []

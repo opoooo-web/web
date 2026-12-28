@@ -1,86 +1,99 @@
 {
-  "generatedAt": "2026-12-27T22:23:57.245Z",
+  "generatedAt": "2026-12-28T02:53:18.643Z",
   "generatedBy": "gemini-cli",
   "model": "gemini-2.5-flash",
-  "narrative": "Global technology and infrastructure developments are shaped by tightening export controls, AI cryptographic safety guardrails, and shifting hardware resource demands. Meanwhile, open-source platform milestones and advanced medical diagnostics highlight steady progress across developer and science ecosystems.",
+  "narrative": "Recent developments highlight significant progress in AI agent architectures, infrastructure scaling with disaggregated inference, and security guardrails across major tech platforms. Meanwhile, developer ecosystems and space science continue to advance with new hardware optimizations and planetary mission milestones. Industry stakeholders are increasingly focusing on robust defense mechanisms against sophisticated cyber attacks and semiconductor supply chain resilience.",
   "highlights": [
     {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "whyItMatters": "Proposed chip export controls trigger intense debate over geopolitical stability and global semiconductor manufacturing supply chains.",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
-      "category": "Technology",
-      "publishedAt": "2026-12-27T22:15:00.000Z"
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "whyItMatters": "Highlights growing community scrutiny over AI safety and model governance decisions.",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51080871",
+      "category": "Developer",
+      "publishedAt": "2026-12-28T02:37:09.000Z"
+    },
+    {
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "whyItMatters": "Demonstrates major power efficiency gains for running Linux on modern Apple silicon.",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://axxzywastaken.github.io/aurora-feed",
+      "category": "Developer",
+      "publishedAt": "2026-12-28T00:56:44.000Z"
     },
     {
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "whyItMatters": "Tech companies are deploying crucial safety constraints to ensure AI models do not inadvertently compromise digital encryption standards.",
+      "whyItMatters": "Addresses critical security concerns around generative AI capabilities and cryptographic safety.",
       "sourceName": "TechCrunch",
       "sourceUrl": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
       "category": "Technology",
       "publishedAt": "2026-12-27T19:32:22.000Z"
     },
     {
-      "title": "AI debt insurance cost surges to record level",
-      "whyItMatters": "Financial markets are pricing in heightened risks and capital pressures as heavy investments in artificial intelligence infrastructure accelerate.",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "whyItMatters": "Unlocks high-performance data processing speeds by leveraging GPU acceleration for JSON parsing.",
       "sourceName": "Hacker News",
-      "sourceUrl": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "sourceUrl": "http://chunkofcoal.com/posts/gpu-json",
       "category": "Developer",
-      "publishedAt": "2026-12-27T19:28:49.000Z"
+      "publishedAt": "2026-12-27T16:51:00.000Z"
     },
     {
-      "title": "New stool test detects 90% of colorectal cancer cases",
-      "whyItMatters": "Non-invasive diagnostic medical breakthroughs promise significantly higher early-stage detection rates for life-threatening diseases.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "category": "Developer",
-      "publishedAt": "2026-12-27T18:46:34.000Z"
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "whyItMatters": "Improves efficiency and throughput for serving multimodal large language models at scale.",
+      "sourceName": "Cloudflare Blog",
+      "sourceUrl": "https://blog.cloudflare.com/tepd-disaggregation",
+      "category": "Infrastructure",
+      "publishedAt": "2026-12-23T20:11:04.000Z"
     },
     {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "whyItMatters": "Explosive demand for advanced AI accelerators consumes an increasing share of global semiconductor lithography manufacturing capacity.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "category": "Developer",
-      "publishedAt": "2026-12-27T13:29:24.000Z"
+      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "whyItMatters": "Showcases stunning astronomical captures that inspire public engagement with space science.",
+      "sourceName": "NASA Breaking News",
+      "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall",
+      "category": "Science",
+      "publishedAt": "2026-12-27T05:05:00.000Z"
     },
     {
-      "title": "New Collision Attacks on SHA-512",
-      "whyItMatters": "Cryptographic security research continues to uncover advanced vulnerabilities in foundational hashing algorithms.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://eprint.iacr.org/2026/3595",
-      "category": "Developer",
-      "publishedAt": "2026-12-27T11:10:56.000Z"
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "whyItMatters": "Leverages behavioral pattern analysis to detect and block sophisticated AI-driven cyber threats.",
+      "sourceName": "Cloudflare Blog",
+      "sourceUrl": "https://blog.cloudflare.com/autonomous-waf",
+      "category": "Infrastructure",
+      "publishedAt": "2026-12-22T20:50:57.000Z"
     },
     {
-      "title": "Asahi Linux Progress Linux 7.4",
-      "whyItMatters": "Open-source hardware enablement projects deliver major milestone updates for running native Linux on Apple Silicon devices.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://asahilinux.org/2026/12/progress-report-7-4",
-      "category": "Developer",
-      "publishedAt": "2026-12-27T10:13:54.000Z"
+      "title": "Introducing OpenAI Voyager",
+      "whyItMatters": "Expands access to cutting-edge AI capabilities designed to solve complex long-standing research challenges.",
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/index/voyager",
+      "category": "AI",
+      "publishedAt": "2026-12-21T14:00:00.000Z"
     }
   ],
   "topics": [
     {
-      "name": "Artificial Intelligence",
-      "summary": "AI model safety guardrails, infrastructure financing risks, and capability scaling define current tech trends.",
-      "itemCount": 45
+      "name": "AI & Machine Learning",
+      "summary": "Recent advances in multimodal models, agentic frameworks, and AI governance across major labs.",
+      "itemCount": 85
     },
     {
       "name": "Developer Ecosystem",
-      "summary": "Open-source platforms, hardware enablement, and software tooling updates drive builder engagement.",
-      "itemCount": 120
+      "summary": "Discussions on open source sustainability, hardware performance optimization, and developer tool performance.",
+      "itemCount": 50
     },
     {
-      "name": "Security & Cryptography",
-      "summary": "Cryptanalysis research and cyber threat alerts underscore ongoing challenges in digital defense.",
-      "itemCount": 35
+      "name": "Infrastructure & Security",
+      "summary": "Innovations in disaggregated inference, autonomous WAF, and resilient cloud workload protection.",
+      "itemCount": 40
     },
     {
       "name": "Science & Space",
-      "summary": "Medical screening breakthroughs and astronomical observations expand our scientific horizons.",
-      "itemCount": 40
+      "summary": "Astronomy milestones, planetary missions, and cutting-edge space exploration updates.",
+      "itemCount": 35
+    },
+    {
+      "name": "Technology & Policy",
+      "summary": "Global developments in semiconductor supply chains, cybersecurity alerts, and regulatory policies.",
+      "itemCount": 30
     }
   ],
   "notes": []

@@ -1,60 +1,68 @@
 {
-  "generatedAt": "2026-12-29T13:37:49.570Z",
+  "generatedAt": "2026-12-29T21:16:01.437Z",
   "generatedBy": "gemini-cli",
   "model": "gemini-2.5-flash",
-  "narrative": "Recent updates highlight intense enterprise AI advancements alongside heightened cybersecurity vigilance across cloud infrastructure and developer tooling. Major announcements from OpenAI, Google, and Anthropic underscore the rapid expansion of agentic systems, while platform security incidents prompt urgent scrutiny of device policies and supply chains. Meanwhile, infrastructure providers like Cloudflare are rolling out advanced automated defense mechanisms to handle escalating threat landscapes.",
+  "narrative": "Recent technology briefings highlight accelerating agentic AI deployment, infrastructure disaggregation, and heightened privacy scrutiny across developer platforms. Major announcements from tech leaders underscore rapid model scaling and hardware expansion, while security and data policy updates drive robust defensive architectures. Meanwhile, scientific explorations and infrastructure resilience efforts continue to set new benchmarks for 2027.",
   "highlights": [
     {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "whyItMatters": "Advancing humanoid robotics could soon outpace automotive profit margins, signaling a major hardware shift for autonomous transport pioneers.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+      "category": "Technology",
+      "publishedAt": "2026-12-29T20:15:00.000Z"
+    },
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "whyItMatters": "Shift toward infrastructure consolidation and cheaper intelligence will reshape enterprise AI adoption and frontier lab economics in the coming year.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+      "category": "Technology",
+      "publishedAt": "2026-12-29T15:45:00.000Z"
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "whyItMatters": "Quiet updates to user privacy policies highlight ongoing industry-wide friction over data harvesting for artificial intelligence training.",
+      "sourceName": "The Verge",
+      "sourceUrl": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "category": "Technology",
+      "publishedAt": "2026-12-29T13:57:14.000Z"
+    },
+    {
       "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "whyItMatters": "User backlash and privacy concerns forced Anthropic to quickly remove a controversial device-scanning feature from its desktop software.",
+      "whyItMatters": "Intense user backlash forced Anthropic to rapidly withdraw an intrusive device inspection module from its desktop application.",
       "sourceName": "The Verge",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "category": "Technology",
-      "publishedAt": "2026-12-29T11:12:53.000Z"
+      "publishedAt": "2026-12-29T11:11:29.000Z"
     },
     {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "whyItMatters": "OpenAI continues its vertical push into regulated enterprise sectors with enhanced financial reasoning and compliance tools.",
-      "sourceName": "OpenAI News",
-      "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates",
-      "category": "AI",
-      "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "title": "Major breach of Ansible's official registry",
-      "whyItMatters": "A significant security compromise in Ansible's official registry highlights ongoing supply chain risks for DevOps automation.",
-      "sourceName": "Hacker News",
-      "sourceUrl": "https://lava.security/blog/ansible-galaxy-compromise",
-      "category": "Developer",
-      "publishedAt": "2026-12-28T17:00:54.000Z"
-    },
-    {
-      "title": "Introducing Autonomous WAF: The attack is in the pattern",
-      "whyItMatters": "Cloudflare is deploying automated behavioral analysis to counter multi-request probing campaigns launched by AI agents.",
-      "sourceName": "Cloudflare Blog",
-      "sourceUrl": "https://blog.cloudflare.com/autonomous-waf",
-      "category": "Infrastructure",
-      "publishedAt": "2026-12-22T20:50:57.000Z"
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "whyItMatters": "Google introduces Gemini Titanium to provide state-of-the-art performance for defensive cybersecurity operations.",
+      "title": "60 of our biggest announcements in 2026",
+      "whyItMatters": "Google's year-in-review timeline showcases rapid multi-modal model iterations and agentic platform expansion across hardware and software.",
       "sourceName": "Google AI",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
       "category": "AI",
-      "publishedAt": "2026-12-16T16:00:00.000Z"
+      "publishedAt": "2026-12-29T15:00:00.000Z"
     },
     {
-      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-      "whyItMatters": "A prolonged cyberattack on Springer Nature demonstrates the severe vulnerabilities academic publishers face against intrusions.",
-      "sourceName": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-      "category": "Technology",
-      "publishedAt": "2026-12-28T15:46:39.000Z"
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "whyItMatters": "Streamlining core network routing and DNS architecture significantly improves developer platform reliability and root-cause diagnostics.",
+      "sourceName": "GitHub Blog",
+      "sourceUrl": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+      "category": "Developer",
+      "publishedAt": "2026-12-28T16:00:00.000Z"
+    },
+    {
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "whyItMatters": "Advanced disaggregation of tokenizers and vision encoders unlocks higher throughput and more efficient routing for serving multimodal LLMs at scale.",
+      "sourceName": "Cloudflare Blog",
+      "sourceUrl": "https://blog.cloudflare.com/tepd-disaggregation",
+      "category": "Infrastructure",
+      "publishedAt": "2026-12-23T20:11:04.000Z"
     },
     {
       "title": "How will we know when we’ve found life beyond Earth?",
-      "whyItMatters": "Researchers evaluate advanced biosignature detection methods fifty years after humanity's first Viking mission to Mars.",
+      "whyItMatters": "Decades after early planetary landing probes, scientists are refining sophisticated biosignature criteria to detect extraterrestrial life.",
       "sourceName": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth",
       "category": "Science",
@@ -64,28 +72,28 @@
   "topics": [
     {
       "name": "AI",
-      "summary": "Continued rollout of advanced frontier models, financial intelligence tools, and automated cyber defense systems.",
-      "itemCount": 92
-    },
-    {
-      "name": "Developer",
-      "summary": "Discussions on software factory productivity, historic source code recovery, and registry security compromises.",
-      "itemCount": 74
+      "summary": "Continuous advancement in multimodal foundation models, agentic workflows, and automated reasoning tools.",
+      "itemCount": 134
     },
     {
       "name": "Technology",
-      "summary": "Publisher cyber incidents, export controls, and year-in-review highlights across consumer and policy tech.",
-      "itemCount": 42
-    },
-    {
-      "name": "Science",
-      "summary": "Explorations into biosignatures for life beyond Earth, space mission milestones, and environmental monitoring.",
-      "itemCount": 18
+      "summary": "Developments in robotics profitability, hardware ecosystems, privacy policies, and export regulations.",
+      "itemCount": 50
     },
     {
       "name": "Infrastructure",
-      "summary": "Edge anti-DoS protection, inference disaggregation engines, and post-quantum cryptographic upgrades.",
-      "itemCount": 14
+      "summary": "Innovations in edge networking, UDP flood protection, inference disaggregation, and post-quantum security.",
+      "itemCount": 26
+    },
+    {
+      "name": "Science",
+      "summary": "Extraterrestrial biosignature detection, stellar formation imaging, and advanced environmental research.",
+      "itemCount": 20
+    },
+    {
+      "name": "Developer",
+      "summary": "Improvements in DNS resiliency, Git workflow optimization, and security tooling for modern engineering teams.",
+      "itemCount": 10
     }
   ],
   "notes": []
